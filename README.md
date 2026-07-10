@@ -1,9 +1,16 @@
 # STG Pacs — Automated Packaging Machinery Website
 
-> This website was made for a client.
+**Client Project** | Professional Web Development
 
-A full clone of the [Packway (packway.com)](https://www.packway.com/) website layout, rebranded as **STG Pacs**.  
-Built with pure HTML, CSS, and JavaScript — no frameworks or build tools required.
+Developed a full-stack responsive website for an international packaging machinery client, replicating and rebranding an existing production site (packway.com). Built with **HTML5, CSS3, and Vanilla JavaScript** — zero frameworks, zero build tools — delivering a lightweight, fast-loading production-ready site.
+
+## Key Highlights
+
+- **6 responsive pages**: Homepage, product catalog with dynamic sidebar filters, about, contact, inquiry/quote system, and industry solutions
+- **Interactive features**: Hero slideshow, tabbed content sections, inquiry cart with localStorage persistence, full-text search modal, responsive slide-out navigation
+- **Complete CSS design system**: Custom properties for consistent theming (typography, color tokens, spacing)
+- **Mobile-first approach**: Pixel-accurate, responsive layout with sticky header, fixed action panel, and expanding accordion components
+- **Production-ready**: Deployed with Python-based local dev server for easy handoff
 
 ---
 
