@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | STG Pacs Packaging Machinery</title>
+  <meta name="description" content="Browse STG Pacs full catalog of carton erectors, carton sealers, strapping machines and inline systems. Filter by application and request a quote.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header id="main-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo" id="site-logo">
+      <div class="logo-box">STG</div>
+      <div class="logo-text">
+        <span>Packaging Systems</span>
+        <span>STG PACS</span>
+      </div>
+    </a>
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <ul style="display:flex;gap:0;align-items:center;">
+        <li class="nav-item"><a href="products.html" class="nav-link active" id="nav-products">Products</a></li>
+        <li class="nav-item"><a href="products.html" class="nav-link" id="nav-inline">Inline Systems</a></li>
+        <li class="nav-item"><a href="inquiry.html" class="nav-link" id="nav-catalogues">E-Catalogues</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link" id="nav-about">About STG Pacs</a></li>
+        <li class="nav-item"><a href="solutions.html" class="nav-link" id="nav-solutions">Case Studies</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link" id="nav-contact">Contact Us</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="search-btn" aria-label="Search">🔍</button>
+      <button class="icon-btn" aria-label="Language">🌐</button>
+      <button class="icon-btn mobile-toggle" id="mobile-toggle" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<div class="right-panel" id="right-panel">
+  <button class="rp-btn rp-btn-menu" id="rp-menu-btn"><span>Menu</span><span class="rp-icon">≡</span></button>
+  <a href="contact.html" class="rp-btn rp-btn-contact"><span>Contact</span></a>
+  <button class="rp-btn rp-btn-inquiry" id="rp-inquiry-btn"><span>Inquiry</span><span class="rp-badge" id="rp-badge-count">0</span></button>
+</div>
+
+<!-- INNER HERO -->
+<div class="inner-hero" id="products-hero">
+  <div class="inner-hero-inner">
+    <div class="inner-hero-label">Solutions</div>
+    <h1><span>BY PRODUCT</span></h1>
+    <p>The product solution approach is oriented toward product <strong>specifications and features</strong>, assisting customers in selecting suitable equipment. Ideal for customers with a clear understanding of their needs — whether for specified or customized specifications.</p>
+  </div>
+</div>
+
+<!-- CATALOG LAYOUT -->
+<div class="catalog-wrap" id="catalog-main-wrap">
+
+  <!-- Sidebar -->
+  <aside class="catalog-sidebar" id="catalog-sidebar">
+    <h2 style="font-family:var(--font-cond);font-weight:800;font-size:1rem;text-transform:uppercase;letter-spacing:0.12em;color:var(--navy);margin-bottom:16px;">SOLUTIONS</h2>
+
+    <div class="sidebar-group" id="sidebar-by-product">
+      <div class="sidebar-group-header" id="sg-header-product">
+        BY PRODUCT <span class="sg-icon">+</span>
+      </div>
+      <div class="sidebar-sub" id="sg-sub-product">
+        <label class="sidebar-sub-item" for="filter-erectors">
+          <input type="checkbox" class="sidebar-filter-check cat-filter" id="filter-erectors" value="erectors"> Carton Erectors
+        </label>
+        <label class="sidebar-sub-item" for="filter-sealers">
+          <input type="checkbox" class="sidebar-filter-check cat-filter" id="filter-sealers" value="sealers"> Carton Sealers
+        </label>
+        <label class="sidebar-sub-item" for="filter-strapping">
+          <input type="checkbox" class="sidebar-filter-check cat-filter" id="filter-strapping" value="strapping"> Strapping Machines
+        </label>
+        <label class="sidebar-sub-item" for="filter-inline">
+          <input type="checkbox" class="sidebar-filter-check cat-filter" id="filter-inline" value="inline"> Inline Systems
+        </label>
+      </div>
+    </div>
+
+    <div class="sidebar-group" id="sidebar-by-application">
+      <div class="sidebar-group-header" id="sg-header-app">BY APPLICATION <span class="sg-icon">+</span></div>
+      <div class="sidebar-sub" id="sg-sub-app">
+        <label class="sidebar-sub-item" for="filter-forming">
+          <input type="checkbox" class="sidebar-filter-check cat-filter" id="filter-forming" value="erectors"> Forming
+        </label>
+        <label class="sidebar-sub-item" for="filter-sealing-app">
+          <input type="checkbox" class="sidebar-filter-check cat-filter" id="filter-sealing-app" value="sealers"> Sealing
+        </label>
+        <label class="sidebar-sub-item" for="filter-strapping-app">
+          <input type="checkbox" class="sidebar-filter-check cat-filter" id="filter-strapping-app" value="strapping"> Strapping
+        </label>
+      </div>
+    </div>
+
+    <div class="sidebar-group" id="sidebar-by-industry">
+      <div class="sidebar-group-header" id="sg-header-ind">BY INDUSTRY <span class="sg-icon">+</span></div>
+      <div class="sidebar-sub" id="sg-sub-ind">
+        <div class="sidebar-sub-item">Food &amp; Beverage</div>
+        <div class="sidebar-sub-item">Textile</div>
+        <div class="sidebar-sub-item">Chemical</div>
+        <div class="sidebar-sub-item">Logistic</div>
+        <div class="sidebar-sub-item">Furniture</div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main content area -->
+  <div id="catalog-content">
+    <div class="catalog-search-bar" id="catalog-search-bar">
+      <span class="si">🔍</span>
+      <input type="text" id="catalog-search-input" placeholder="Search model name, specification, application…" autocomplete="off">
+    </div>
+    <div class="products-grid" id="catalog-grid">
+      <!-- Rendered by JS -->
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer id="main-footer">
+  <div class="footer-top">
+    <div class="footer-top-inner">
+      <div class="footer-logo-block">
+        <a href="index.html" class="logo" id="footer-logo">
+          <div class="logo-box">STG</div>
+          <div class="logo-text"><span>Packaging Systems</span><span>STG PACS</span></div>
+        </a>
+      </div>
+      <nav class="footer-nav-block">
+        <a href="about.html" class="footer-nav-link">About STG Pacs</a>
+        <a href="products.html" class="footer-nav-link">Solutions</a>
+        <a href="inquiry.html" class="footer-nav-link">E-Catalogues</a>
+        <a href="contact.html" class="footer-nav-link">Contact Us</a>
+      </nav>
+    </div>
+  </div>
+  <hr class="footer-divider">
+  <div class="footer-bottom-inner">
+    <div><div class="footer-col-label">TEL</div><div class="footer-col-val">+886 4 23591858</div></div>
+    <div><div class="footer-col-label">FAX</div><div class="footer-col-val">+886 4 23590686</div></div>
+    <div><div class="footer-col-label">EMAIL</div><div class="footer-col-val">sales@stgpacs.com</div></div>
+    <div><div class="footer-col-label">ADDRESS</div><div class="footer-col-val">56, 35th Rd. Taichung Ind. Park,<br>Taichung 407, TAIWAN</div></div>
+    <div class="footer-cta-col">
+      <a href="contact.html" class="footer-cta-btn">CONTACT US <span>+</span></a>
+      <a href="inquiry.html" class="footer-cta-btn">E-CATALOGUE <span>+</span></a>
+    </div>
+  </div>
+  <div class="footer-copyright">&copy; 2026 STG Pacs (PWI Packway Inc.) · All rights reserved.</div>
+</footer>
+
+<!-- Drawers & Search (shared) -->
+<div class="menu-overlay" id="menu-overlay"></div>
+<div class="menu-drawer" id="menu-drawer" role="dialog">
+  <button class="menu-drawer-close" id="menu-drawer-close">✕</button>
+  <nav class="menu-drawer-links">
+    <a href="products.html" class="menu-drawer-link">Products</a>
+    <a href="inquiry.html" class="menu-drawer-link">E-Catalogues</a>
+    <a href="about.html" class="menu-drawer-link">About STG Pacs</a>
+    <a href="solutions.html" class="menu-drawer-link">Case Studies</a>
+    <a href="contact.html" class="menu-drawer-link">Contact Us</a>
+  </nav>
+</div>
+<div class="menu-overlay" id="inquiry-overlay"></div>
+<aside class="inquiry-drawer" id="inquiry-drawer" role="dialog">
+  <div class="inquiry-drawer-header">
+    <span class="inquiry-drawer-title">Quote Inquiry List</span>
+    <button class="inquiry-drawer-close" id="inquiry-drawer-close">✕</button>
+  </div>
+  <div class="inquiry-drawer-items" id="inquiry-drawer-items"></div>
+  <div class="inquiry-drawer-footer">
+    <p style="font-size:0.82rem;color:var(--text-light);text-align:center;">Add all required machines before submitting.</p>
+    <a href="inquiry.html" class="inquiry-go-btn">Proceed to Inquiry Form →</a>
+  </div>
+</aside>
+<div class="search-modal-wrap" id="search-modal-wrap" role="dialog">
+  <div class="search-modal-box" id="search-modal-box">
+    <div class="search-modal-input-wrap">
+      <span class="search-icon">🔍</span>
+      <input class="search-input" id="search-input" type="text" placeholder="Search machinery, models, applications…" autocomplete="off">
+    </div>
+    <div class="search-results-list" id="search-results-list"></div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
