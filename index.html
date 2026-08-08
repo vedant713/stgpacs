@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STG Pacs | Automated Packaging Machinery Manufacturer</title>
+  <meta name="description" content="STG Pacs (Packgenics Packaging & Automation) is a Mumbai-based manufacturer of filling, capping, labelling, carton sealing, strapping machines, scissor lifts and plastic grinder machines.">
+  <link rel="stylesheet" href="css/style.css">
+  <script>(function(){var t=localStorage.getItem('stgpacs_theme');if(t==='dark')document.documentElement.classList.add('dark');})();</script>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════
+     HEADER
+═══════════════════════════════════════════ -->
+<header id="main-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo" id="site-logo">
+      <div class="logo-box">STG</div>
+      <div class="logo-text">
+        <span>Packaging Systems</span>
+        <span>STG PACS</span>
+      </div>
+    </a>
+
+        <nav class="main-nav" aria-label="Primary Navigation">
+          <ul style="display:flex;gap:0;align-items:center;">
+            <li class="nav-item"><a href="index.html" class="nav-link active" id="nav-home">Home</a></li>
+            <li class="nav-item">
+              <a href="products.html" class="nav-link" id="nav-products">Products</a>
+               <div class="dropdown" id="products-dropdown">
+                 <a href="products.html?q=erectors">Carton Erectors</a>
+                 <a href="products.html?q=sealers">Carton Sealers</a>
+                 <a href="products.html?q=strapping">Strapping Machines</a>
+               </div>
+              </li>
+              <li class="nav-item"><a href="inquiry.html" class="nav-link" id="nav-catalogues">Machine Inquiry</a></li>
+              <li class="nav-item"><a href="about.html" class="nav-link" id="nav-about">About STG Pacs</a></li>
+              <li class="nav-item"><a href="contact.html" class="nav-link" id="nav-contact">Contact Us</a></li>
+            </ul>
+          </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" id="search-btn" aria-label="Search">🔍</button>
+      <button class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
+      <button class="icon-btn" aria-label="Language">🌐</button>
+      <button class="icon-btn mobile-toggle" id="mobile-toggle" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- Right Fixed Panel -->
+<div class="right-panel" id="right-panel">
+  <button class="rp-btn rp-btn-menu" id="rp-menu-btn">
+    <span>Menu</span>
+    <span class="rp-icon">≡</span>
+  </button>
+  <a href="contact.html" class="rp-btn rp-btn-contact">
+    <span>Contact</span>
+  </a>
+  <button class="rp-btn rp-btn-inquiry" id="rp-inquiry-btn">
+    <span>Inquiry</span>
+    <span class="rp-badge" id="rp-badge-count">0</span>
+  </button>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     HERO SECTION
+═══════════════════════════════════════════ -->
+<section class="hero" id="hero-section" aria-label="Hero Banner">
+  <div class="hero-slides">
+    <div class="hero-slide active" id="slide-1">
+      <img src="images/hero-bg-1.jpg" alt="Automated packaging line with conveyor belts and industrial machinery">
+    </div>
+    <div class="hero-slide" id="slide-2">
+      <img src="images/hero-bg-2.jpg" alt="Modern strapping and packaging machinery in beverage plant">
+    </div>
+    <div class="hero-slide" id="slide-3">
+      <img src="images/hero-bg-3.jpg" alt="Industrial factory with automated packaging systems and equipment">
+    </div>
+  </div>
+
+  <div class="hero-content container">
+    <div class="hero-text">
+      <h1 class="hero-title">Innovative Products<br>Sustainable Business</h1>
+      <p class="hero-subtitle">Global Trade &amp; Marketing</p>
+    </div>
+  </div>
+
+  <!-- Slide indicators -->
+  <div class="hero-indicators" id="hero-indicators">
+    <span class="hero-dot-label active" id="dot-1">01</span>
+    <div class="hero-line"></div>
+    <span class="hero-dot-label" id="dot-2">03</span>
+  </div>
+
+  <!-- Scroll hint -->
+  <div class="scroll-hint" id="scroll-hint">
+    <span>Scroll Down</span>
+    <div class="scroll-arrow"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     PRODUCT SOLUTION SECTION
+═══════════════════════════════════════════ -->
+<section class="ps-section" id="product-solution-section">
+  <div class="ps-watermark">SOLUTIONS</div>
+
+  <!-- Top row: heading + description -->
+  <div class="ps-top">
+    <div>
+      <h2 class="ps-heading" id="ps-main-heading">PRODUCT SOLUTION</h2>
+      <!-- Category list -->
+      <div class="ps-cats" id="ps-categories" role="tablist">
+        <div class="ps-cat-item active" data-cat="erectors" role="tab" tabindex="0" id="ps-cat-erectors">
+          <span class="ps-cat-num">01</span>
+          <span class="ps-cat-name">Carton Erectors</span>
+        </div>
+        <div class="ps-cat-item" data-cat="sealers" role="tab" tabindex="0" id="ps-cat-sealers">
+          <span class="ps-cat-num">02</span>
+          <span class="ps-cat-name">Carton Sealers</span>
+        </div>
+        <div class="ps-cat-item" data-cat="strapping" role="tab" tabindex="0" id="ps-cat-strapping">
+          <span class="ps-cat-num">03</span>
+          <span class="ps-cat-name">Strapping Machines</span>
+        </div>
+        <div class="ps-cat-item" data-cat="inline" role="tab" tabindex="0" id="ps-cat-inline">
+          <span class="ps-cat-num">04</span>
+          <span class="ps-cat-name">Inline Systems</span>
+        </div>
+        <div class="ps-cat-item" data-cat="filling" role="tab" tabindex="0" id="ps-cat-filling">
+          <span class="ps-cat-num">05</span>
+          <span class="ps-cat-name">Filling, Capping &amp; Labelling</span>
+        </div>
+        <div class="ps-cat-item" data-cat="grinder" role="tab" tabindex="0" id="ps-cat-grinder">
+          <span class="ps-cat-num">06</span>
+          <span class="ps-cat-name">Plastic Grinder</span>
+        </div>
+      </div>
+    </div>
+    <div class="ps-desc" id="ps-description">
+      The product solution approach is oriented toward product <strong>specifications and features</strong>, assisting customers in selecting suitable equipment products. This method is ideal for customers with a clear understanding of their needs — whether for <strong>specified or customized specifications and functions</strong> — selecting products based on precise requirements to ensure <strong>efficient fulfillment</strong> of their specific standards.
+    </div>
+  </div>
+
+  <!-- Product panels -->
+  <div class="ps-panel-area" id="ps-panel-area">
+
+    <div class="ps-panel active" data-cat="erectors" id="panel-erectors" role="tabpanel">
+      <div class="ps-panel-diagram">
+        <img src="images/products/PG-_CT_N_p2_img2.jpeg" alt="Carton Forming & Sealing System" class="ps-panel-img" id="erector-diagram-img">
+        <div class="ps-panel-thumb-row">
+          <img src="images/products/PG-_CT_N_p2_img2.jpeg" alt="Carton sealer thumbnail" class="ps-panel-thumb" id="erector-thumb-1">
+          <img src="images/products/PG-_CT_N_p6_img2.jpeg" alt="Pneumatic sealer thumbnail" class="ps-panel-thumb" id="erector-thumb-2">
+        </div>
+      </div>
+      <div class="ps-panel-info">
+        <h3 class="ps-panel-cat" id="erector-cat-label">CARTON ERECTORS</h3>
+        <p class="ps-panel-text" id="erector-desc">Our carton erectors span from semi-automatic models, which efficiently form cartons for moderate production needs, to fully automatic systems capable of high-speed continuous operation — forming, folding, and sealing bottom flaps in a single pass.</p>
+        <a href="products.html" class="read-more" id="erector-read-more">Read More +</a>
+      </div>
+    </div>
+
+    <div class="ps-panel" data-cat="sealers" id="panel-sealers" role="tabpanel">
+      <div class="ps-panel-diagram">
+        <img src="images/products/PG-_CT_N_p2_img2.jpeg" alt="Carton Sealer System" class="ps-panel-img" id="sealer-diagram-img">
+        <div class="ps-panel-thumb-row">
+          <img src="images/products/PG-_CT_N_p2_img2.jpeg" alt="PG-CT standard sealer" class="ps-panel-thumb" id="sealer-thumb-1">
+          <img src="images/products/PG-_CT_N_p5_img2.jpeg" alt="PG-CT side sealer" class="ps-panel-thumb" id="sealer-thumb-2">
+        </div>
+      </div>
+      <div class="ps-panel-info">
+        <h3 class="ps-panel-cat" id="sealer-cat-label">CARTON SEALERS</h3>
+        <p class="ps-panel-text" id="sealer-desc">STG Pacs sealing machines apply OPP or paper adhesive tape to the top and bottom of cartons. Our random carton sealers automatically detect box dimensions and self-adjust via pneumatic cylinders — ideal for facilities shipping multiple package sizes on a single line.</p>
+        <a href="products.html" class="read-more" id="sealer-read-more">Read More +</a>
+      </div>
+    </div>
+
+    <div class="ps-panel" data-cat="strapping" id="panel-strapping" role="tabpanel">
+      <div class="ps-panel-diagram">
+        <img src="images/products/PG-_AS_p2_img2.png" alt="Strapping Machine System" class="ps-panel-img" id="strapping-diagram-img">
+        <div class="ps-panel-thumb-row">
+          <img src="images/products/PG-_SA_p2_img2.png" alt="PG-SA01 strapping machine" class="ps-panel-thumb" id="strapping-thumb-1">
+          <img src="images/products/PG-_AS_p2_img2.png" alt="PG-FAS04 strapping system" class="ps-panel-thumb" id="strapping-thumb-2">
+        </div>
+      </div>
+      <div class="ps-panel-info">
+        <h3 class="ps-panel-cat" id="strapping-cat-label">STRAPPING MACHINES</h3>
+        <p class="ps-panel-text" id="strapping-desc">Our PP and PET strapping systems range from semi-automatic table machines for light to medium loads, up to fully-automatic inline conveyor strapping units with loop sensors, tension control and heat-seal welding — engineered for 24/7 production environments.</p>
+        <a href="products.html" class="read-more" id="strapping-read-more">Read More +</a>
+      </div>
+    </div>
+
+    <div class="ps-panel" data-cat="inline" id="panel-inline" role="tabpanel">
+      <div class="ps-panel-diagram">
+        <img src="images/products/PG_TAPING_AND_STRAPPING_COMBO_MACHINE_p2_img2.png" alt="Taping & Strapping Combo Machine" class="ps-panel-img" id="inline-diagram-img">
+        <div class="ps-panel-thumb-row">
+          <img src="images/products/PG_TAPING_AND_STRAPPING_COMBO_MACHINE_p2_img2.png" alt="Combo machine thumbnail" class="ps-panel-thumb" id="inline-thumb-1">
+          <img src="images/products/PG-_SCIOSSOR_LIFT_p2_img3.png" alt="Scissor lift thumbnail" class="ps-panel-thumb" id="inline-thumb-2">
+        </div>
+      </div>
+      <div class="ps-panel-info">
+        <h3 class="ps-panel-cat" id="inline-cat-label">INLINE SYSTEMS</h3>
+        <p class="ps-panel-text" id="inline-desc">Complete end-of-line turnkey solutions integrating carton sealing and strapping into a single synchronized conveyor layout. Includes the Taping &amp; Strapping Combo Machine and Hydraulic Scissor Lifts for material handling up to 15,000 kg.</p>
+        <a href="products.html" class="read-more" id="inline-read-more">Read More +</a>
+      </div>
+    </div>
+
+    <div class="ps-panel" data-cat="filling" id="panel-filling" role="tabpanel">
+      <div class="ps-panel-diagram">
+        <img src="images/products/FILLCAPLABEL_MACHINE_cataloge_p1_img2.png" alt="Filling, Capping & Labelling Machines" class="ps-panel-img" id="filling-diagram-img">
+        <div class="ps-panel-thumb-row">
+          <img src="images/products/FILLCAPLABEL_MACHINE_cataloge_p2_img3.png" alt="Oil filling machine thumbnail" class="ps-panel-thumb" id="filling-thumb-1">
+          <img src="images/products/FILLCAPLABEL_MACHINE_cataloge_p3_img3.png" alt="Capping machine thumbnail" class="ps-panel-thumb" id="filling-thumb-2">
+        </div>
+      </div>
+      <div class="ps-panel-info">
+        <h3 class="ps-panel-cat" id="filling-cat-label">FILLING, CAPPING &amp; LABELLING</h3>
+        <p class="ps-panel-text" id="filling-desc">PLC-based liquid filling machines for oils, creams and viscous liquids — available in 1 to 8 head configurations. Complemented by automatic ROPP/PLC capping machines and sticker labelling machines for complete bottling lines.</p>
+        <a href="products.html" class="read-more" id="filling-read-more">Read More +</a>
+      </div>
+    </div>
+
+    <div class="ps-panel" data-cat="grinder" id="panel-grinder" role="tabpanel">
+      <div class="ps-panel-diagram">
+        <img src="images/products/_RE_16_WITH_BLOWER_p3_img5.png" alt="Plastic Grinder Machine RE 16 with Blower" class="ps-panel-img" id="grinder-diagram-img">
+        <div class="ps-panel-thumb-row">
+          <img src="images/products/_RE_16_WITH_BLOWER_p3_img1.png" alt="Grinder thumbnail 1" class="ps-panel-thumb" id="grinder-thumb-1">
+          <img src="images/products/_RE_16_WITH_BLOWER_p3_img3.png" alt="Grinder thumbnail 2" class="ps-panel-thumb" id="grinder-thumb-2">
+        </div>
+      </div>
+      <div class="ps-panel-info">
+        <h3 class="ps-panel-cat" id="grinder-cat-label">PLASTIC GRINDER</h3>
+        <p class="ps-panel-text" id="grinder-desc">Heavy-duty plastic grinder machines with blower for recycling PET bottles, jars, laminates, films and wrappers. The RE 16" model delivers 80–100 kg/hour grinding capacity with a continuous duty cycle and safety-interlocked hopper.</p>
+        <a href="products.html" class="read-more" id="grinder-read-more">Read More +</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     APPLICATION SOLUTIONS TABS
+═══════════════════════════════════════════ -->
+<section class="app-section" id="application-solutions-section">
+  <div class="container">
+    <h2 class="app-title" id="app-title">APPLICATION SOLUTIONS</h2>
+  </div>
+
+  <nav class="app-tabs-nav" id="app-tabs-nav" role="tablist" aria-label="Application Solution Tabs">
+    <button class="app-tab active" data-tab="forming" id="app-tab-forming" role="tab">
+      <span class="tab-num">01</span>&nbsp; FORMING
+    </button>
+    <button class="app-tab" data-tab="sealing" id="app-tab-sealing" role="tab">
+      <span class="tab-num">02</span>&nbsp; SEALING
+    </button>
+    <button class="app-tab" data-tab="strapping" id="app-tab-strapping" role="tab">
+      <span class="tab-num">03</span>&nbsp; STRAPPING
+    </button>
+    <button class="app-tab" data-tab="wrapping" id="app-tab-wrapping" role="tab">
+      <span class="tab-num">04</span>&nbsp; WRAPPING
+    </button>
+  </nav>
+
+  <!-- FORMING -->
+  <div class="app-panel active" data-tab="forming" id="app-panel-forming" role="tabpanel">
+    <div class="app-grid">
+      <article class="app-card" id="app-card-forming-1">
+        <div class="app-card-icon">
+          <img src="images/products/PG_TAPING_AND_STRAPPING_COMBO_MACHINE_p2_img2.png" alt="Taping & Strapping Combo Machine" onerror="this.style.display='none'">
+        </div>
+        <div class="app-card-body">
+          <div class="app-card-name">Taping &amp; Strapping Combo</div>
+          <div class="app-card-sub">Carton sealing + strapping line</div>
+        </div>
+        <div class="app-card-actions"><button class="btn-view-details" onclick="openProductModal('pg-combo-tape-strap')">View Complete Info</button><button class="add-inquiry-btn" onclick="cart.add('pg-combo-tape-strap')">Add to Inquiry</button></div>
+      </article>
+      <article class="app-card" id="app-card-forming-2">
+        <div class="app-card-icon">
+          <img src="images/products/PG-_CT_N_p1_img3.jpeg" alt="PG-CT06 Flap-Folding Carton Sealer" onerror="this.style.display='none'">
+        </div>
+        <div class="app-card-body">
+          <div class="app-card-name">PG-CT06 Flap-Folding Sealer</div>
+          <div class="app-card-sub">Auto flap folding · Top &amp; side belts</div>
+        </div>
+        <div class="app-card-actions"><button class="btn-view-details" onclick="openProductModal('pg-ct06')">View Complete Info</button><button class="add-inquiry-btn" onclick="cart.add('pg-ct06')">Add to Inquiry</button></div>
+      </article>
+      <article class="app-card" id="app-card-forming-3">
+        <div class="app-card-icon">
+          <img src="images/products/PG-_CT_N_p6_img2.jpeg" alt="PG-CT Pneumatic Carton Sealer" onerror="this.style.display='none'">
+        </div>
+        <div class="app-card-body">
+          <div class="app-card-name">PG-CT09 Pneumatic Sealer</div>
+          <div class="app-card-sub">Fully automatic · 4 taping heads</div>
+        </div>
+        <div class="app-card-actions"><button class="btn-view-details" onclick="openProductModal('pg-ct09')">View Complete Info</button><button class="add-inquiry-btn" onclick="cart.add('pg-ct09')">Add to Inquiry</button></div>
+      </article>
+    </div>
+  </div>
+
+  <!-- SEALING -->
+  <div class="app-panel" data-tab="sealing" id="app-panel-sealing" role="tabpanel">
+    <div class="app-grid">
+      <article class="app-card" id="app-card-sealing-1">
+        <div class="app-card-icon">
+          <img src="images/products/PG-_CT_N_p5_img2.jpeg" alt="PG-CT08 Right & Left Side Sealer" onerror="this.style.display='none'">
+        </div>
+        <div class="app-card-body">
+          <div class="app-card-name">PG-CT08 Side Sealer</div>
+          <div class="app-card-sub">Right &amp; left side taping · Peak blade</div>
+        </div>
+        <div class="app-card-actions"><button class="btn-view-details" onclick="openProductModal('pg-ct08')">View Complete Info</button><button class="add-inquiry-btn" onclick="cart.add('pg-ct08')">Add to Inquiry</button></div>
+      </article>
+      <article class="app-card" id="app-card-sealing-2">
+        <div class="app-card-icon">
+          <img src="images/products/PG-_CT_N_p4_img3.jpeg" alt="PG-CT07 Auto-Sensor Carton Sealer" onerror="this.style.display='none'">
+        </div>
+        <div class="app-card-body">
+          <div class="app-card-name">PG-CT07 Auto-Sensor Sealer</div>
+          <div class="app-card-sub">Heavy &amp; light cartons · Auto start/stop sensor</div>
+        </div>
+        <div class="app-card-actions"><button class="btn-view-details" onclick="openProductModal('pg-ct07')">View Complete Info</button><button class="add-inquiry-btn" onclick="cart.add('pg-ct07')">Add to Inquiry</button></div>
+      </article>
+    </div>
+  </div>
+
+  <!-- STRAPPING -->
+  <div class="app-panel" data-tab="strapping" id="app-panel-strapping" role="tabpanel">
+    <div class="app-grid">
+      <article class="app-card" id="app-card-strapping-1">
+        <div class="app-card-icon">
+          <img src="images/products/PG-_AS_p2_img2.png" alt="PG-AS03 Automatic Strapping Machine" onerror="this.style.display='none'">
+        </div>
+        <div class="app-card-body">
+          <div class="app-card-name">PG-AS03 Auto Strapping</div>
+          <div class="app-card-sub">Aluminum arch · 24V safety</div>
+        </div>
+        <div class="app-card-actions"><button class="btn-view-details" onclick="openProductModal('pg-as03')">View Complete Info</button><button class="add-inquiry-btn" onclick="cart.add('pg-as03')">Add to Inquiry</button></div>
+      </article>
+      <article class="app-card" id="app-card-strapping-2">
+        <div class="app-card-icon">
+          <img src="images/products/PG-_SA_p2_img2.png" alt="PG-SA01 Semi-Automatic Strapping Machine" onerror="this.style.display='none'">
+        </div>
+        <div class="app-card-body">
+          <div class="app-card-name">PG-SA01 Semi-Auto Strapping</div>
+          <div class="app-card-sub">20-sec instant heating · 6–15mm strap</div>
+        </div>
+        <div class="app-card-actions"><button class="btn-view-details" onclick="openProductModal('pg-sa01')">View Complete Info</button><button class="add-inquiry-btn" onclick="cart.add('pg-sa01')">Add to Inquiry</button></div>
+      </article>
+    </div>
+  </div>
+
+  <!-- WRAPPING -->
+  <div class="app-panel" data-tab="wrapping" id="app-panel-wrapping" role="tabpanel">
+    <div class="app-grid">
+      <article class="app-card" id="app-card-wrapping-1">
+        <div class="app-card-icon">
+          <img src="images/products/PG-_SCIOSSOR_LIFT_p2_img3.png" alt="Hydraulic Scissor Lift" onerror="this.style.display='none'">
+        </div>
+        <div class="app-card-body">
+          <div class="app-card-name">Hydraulic Scissor Lift</div>
+          <div class="app-card-sub">500kg – 15,000kg · Custom heights</div>
+        </div>
+        <div class="app-card-actions"><button class="btn-view-details" onclick="openProductModal('pg-scissor-lift')">View Complete Info</button><button class="add-inquiry-btn" onclick="cart.add('pg-scissor-lift')">Add to Inquiry</button></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     INDUSTRY SECTOR SOLUTIONS
+═══════════════════════════════════════════ -->
+<section class="industry-section" id="industry-solutions-section">
+  <div class="industry-header">
+    <h2 class="industry-title" id="industry-title">INDUSTRY SECTOR SOLUTIONS</h2>
+    <p class="industry-desc" id="industry-desc">Industry Sector Solutions involve industry professionals to create tailored products that meet the <strong style="color:#fff;">specific requirements of industries</strong> such as food and beverage, pharmaceuticals, or logistics. STG Pacs works closely with experts to understand the unique standards, regulations, and operational needs of each sector, delivering customized products that ensure high relevance and optimal performance.</p>
+  </div>
+
+  <div class="industry-panels" id="industry-panels-row">
+    <a href="products.html?industry=general" class="industry-panel" id="industry-furniture">
+      <div class="industry-panel-bg" style="background-image:url('images/industry-furniture.png');"></div>
+      <div class="industry-panel-overlay"></div>
+      <div class="industry-panel-content">
+        <div class="industry-panel-num">11</div>
+        <div class="industry-panel-name">FURNITURE</div>
+        <div class="industry-panel-plus">+</div>
+      </div>
+    </a>
+    <a href="products.html?industry=food" class="industry-panel" id="industry-food">
+      <div class="industry-panel-bg" style="background-image:url('images/industry-food.png');"></div>
+      <div class="industry-panel-overlay"></div>
+      <div class="industry-panel-content">
+        <div class="industry-panel-num" style="color:var(--red);">01</div>
+        <div class="industry-panel-name">FOOD &amp; BEVERAGE</div>
+        <div class="industry-panel-plus">+</div>
+      </div>
+    </a>
+    <a href="products.html?industry=general" class="industry-panel" id="industry-textile">
+      <div class="industry-panel-bg" style="background-image:url('images/industry-textile.png');"></div>
+      <div class="industry-panel-overlay"></div>
+      <div class="industry-panel-content">
+        <div class="industry-panel-num">02</div>
+        <div class="industry-panel-name">TEXTILE</div>
+        <div class="industry-panel-plus">+</div>
+      </div>
+    </a>
+    <a href="products.html?industry=chemical" class="industry-panel" id="industry-chemical">
+      <div class="industry-panel-bg" style="background-image:url('images/industry-chemical.png');"></div>
+      <div class="industry-panel-overlay"></div>
+      <div class="industry-panel-content">
+        <div class="industry-panel-num" style="color:var(--red);">03</div>
+        <div class="industry-panel-name">CHEMICAL</div>
+        <div class="industry-panel-plus">+</div>
+      </div>
+    </a>
+    <a href="products.html?industry=logistics" class="industry-panel" id="industry-logistic">
+      <div class="industry-panel-bg" style="background-image:url('images/industry-logistic.png');"></div>
+      <div class="industry-panel-overlay"></div>
+      <div class="industry-panel-content">
+        <div class="industry-panel-num">04</div>
+        <div class="industry-panel-name">LOGISTIC</div>
+        <div class="industry-panel-plus">+</div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     ABOUT SECTION
+═══════════════════════════════════════════ -->
+<section class="about-section" id="about-section">
+  <div class="about-inner">
+    <div class="about-img-wrap">
+      <img src="images/about-v2.jpg" alt="STG Pacs automatic packaging machine" class="about-img" id="about-main-img">
+    </div>
+    <div class="about-text-wrap">
+      <h2 class="about-title" id="about-title">ABOUT STG PACS</h2>
+      <p class="about-subtitle" id="about-subtitle">STG Pacs is a Professional Automatic Packaging System Manufacturer.</p>
+      <p class="about-desc" id="about-desc">Packgenics Packaging &amp; Automation (STG Pacs) is a Mumbai-based manufacturer of industrial packaging machinery. We specialize in liquid filling, capping &amp; labelling machines, carton sealing systems, strapping machines, hydraulic scissor lifts, and plastic grinder machines — delivering reliable, precision-built equipment to industries across India.</p>
+      <a href="about.html" class="about-read-more" id="about-read-more">Read More +</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     CERTIFICATION SECTION
+═══════════════════════════════════════════ -->
+<!-- ═══════════════════════════════════════════
+     CLIENTS SECTION
+═══════════════════════════════════════════ -->
+<section class="clients-section" id="our-clients-section">
+  <div class="clients-header">
+    <div class="clients-watermark">CLIENTS</div>
+    <h2 class="clients-title" id="clients-title">OUR VALUED CLIENTS</h2>
+    <p class="clients-subtitle">Trusted by industry leaders across India and beyond</p>
+  </div>
+
+  <div class="clients-marquee-wrap">
+    <div class="clients-marquee" id="clients-marquee-row1">
+      <div class="clients-track">
+        <span class="client-tag">ALLANA</span>
+        <span class="client-tag">ATOMBERG</span>
+        <span class="client-tag">AMAFH CANS</span>
+        <span class="client-tag">BALMER AND LAWRIE</span>
+        <span class="client-tag">BHARAT PETROLEUM (BPCL)</span>
+        <span class="client-tag">BHILOSA INDUSTRIES</span>
+        <span class="client-tag">CAPRIHANS</span>
+        <span class="client-tag">CROMPTON</span>
+        <span class="client-tag">CENTURY RAYON (ADITYA BIRLA)</span>
+        <span class="client-tag">DHL SUPPLY CHAIN</span>
+        <span class="client-tag">FIT3PL WAREHOUSING PVT LTD</span>
+        <span class="client-tag">GRINDWELL NORTON (SAINT GOBAIN)</span>
+        <span class="client-tag">GOVIND MOTORS</span>
+        <span class="client-tag">HINDUSTAN PETROLEUM (HPCL)</span>
+        <span class="client-tag">INDORAMA SYNTHETICS</span>
+        <span class="client-tag">INDORAMA VENTURES AND YARNS</span>
+        <span class="client-tag">JK MAINI PRECISION</span>
+        <span class="client-tag">KREMOINT</span>
+        <span class="client-tag">L&amp;T</span>
+        <span class="client-tag">LIFEYEILD</span>
+        <!-- duplicate for seamless loop -->
+        <span class="client-tag">ALLANA</span>
+        <span class="client-tag">ATOMBERG</span>
+        <span class="client-tag">AMAFH CANS</span>
+        <span class="client-tag">BALMER AND LAWRIE</span>
+        <span class="client-tag">BHARAT PETROLEUM (BPCL)</span>
+        <span class="client-tag">BHILOSA INDUSTRIES</span>
+        <span class="client-tag">CAPRIHANS</span>
+        <span class="client-tag">CROMPTON</span>
+        <span class="client-tag">CENTURY RAYON (ADITYA BIRLA)</span>
+        <span class="client-tag">DHL SUPPLY CHAIN</span>
+        <span class="client-tag">FIT3PL WAREHOUSING PVT LTD</span>
+        <span class="client-tag">GRINDWELL NORTON (SAINT GOBAIN)</span>
+        <span class="client-tag">GOVIND MOTORS</span>
+        <span class="client-tag">HINDUSTAN PETROLEUM (HPCL)</span>
+        <span class="client-tag">INDORAMA SYNTHETICS</span>
+        <span class="client-tag">INDORAMA VENTURES AND YARNS</span>
+        <span class="client-tag">JK MAINI PRECISION</span>
+        <span class="client-tag">KREMOINT</span>
+        <span class="client-tag">L&amp;T</span>
+        <span class="client-tag">LIFEYEILD</span>
+      </div>
+    </div>
+    <div class="clients-marquee clients-marquee-reverse" id="clients-marquee-row2">
+      <div class="clients-track">
+        <span class="client-tag">MANDAGINI</span>
+        <span class="client-tag">MADELIN ENTERPRISES</span>
+        <span class="client-tag">NANDAN PETROCHEM</span>
+        <span class="client-tag">NEW PACK AGRO CHEM</span>
+        <span class="client-tag">PIDILITE INDUSTRIES</span>
+        <span class="client-tag">PIRAMAL</span>
+        <span class="client-tag">PRINTPLUS</span>
+        <span class="client-tag">RPM GROUP</span>
+        <span class="client-tag">SANATHAN TEXTILES</span>
+        <span class="client-tag">STEEL IMPEX AND INDUSTRIES</span>
+        <span class="client-tag">SCHNEIDER ELECTRIC</span>
+        <span class="client-tag">SCHREIBER</span>
+        <span class="client-tag">TECHNOVA IMAGING SYSTEMS</span>
+        <span class="client-tag">UNIQUE STAR</span>
+        <span class="client-tag">US VITAMIN</span>
+        <span class="client-tag">ULTRAMILE</span>
+        <span class="client-tag">VIBRANTZ COLORANT TECHNOLOGIES</span>
+        <span class="client-tag">WARANA</span>
+        <span class="client-tag">AND MANY MORE</span>
+        <!-- duplicate for seamless loop -->
+        <span class="client-tag">MANDAGINI</span>
+        <span class="client-tag">MADELIN ENTERPRISES</span>
+        <span class="client-tag">NANDAN PETROCHEM</span>
+        <span class="client-tag">NEW PACK AGRO CHEM</span>
+        <span class="client-tag">PIDILITE INDUSTRIES</span>
+        <span class="client-tag">PIRAMAL</span>
+        <span class="client-tag">PRINTPLUS</span>
+        <span class="client-tag">RPM GROUP</span>
+        <span class="client-tag">SANATHAN TEXTILES</span>
+        <span class="client-tag">STEEL IMPEX AND INDUSTRIES</span>
+        <span class="client-tag">SCHNEIDER ELECTRIC</span>
+        <span class="client-tag">SCHREIBER</span>
+        <span class="client-tag">TECHNOVA IMAGING SYSTEMS</span>
+        <span class="client-tag">UNIQUE STAR</span>
+        <span class="client-tag">US VITAMIN</span>
+        <span class="client-tag">ULTRAMILE</span>
+        <span class="client-tag">VIBRANTZ COLORANT TECHNOLOGIES</span>
+        <span class="client-tag">WARANA</span>
+        <span class="client-tag">AND MANY MORE</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="clients-stats" id="clients-stats-row">
+    <div class="clients-stat-item" id="stat-clients">
+      <div class="clients-stat-num">40+</div>
+      <div class="clients-stat-label">Happy Clients</div>
+    </div>
+    <div class="clients-stat-divider"></div>
+    <div class="clients-stat-item" id="stat-industries">
+      <div class="clients-stat-num">10+</div>
+      <div class="clients-stat-label">Industries Served</div>
+    </div>
+    <div class="clients-stat-divider"></div>
+    <div class="clients-stat-item" id="stat-installations">
+      <div class="clients-stat-num">500+</div>
+      <div class="clients-stat-label">Installations</div>
+    </div>
+    <div class="clients-stat-divider"></div>
+    <div class="clients-stat-item" id="stat-pan-india">
+      <div class="clients-stat-num">PAN</div>
+      <div class="clients-stat-label">India Presence</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════ -->
+<footer id="main-footer">
+  <div class="footer-top">
+    <div class="footer-top-inner">
+      <div class="footer-logo-block">
+        <a href="index.html" class="logo" id="footer-logo">
+          <div class="logo-box">STG</div>
+          <div class="logo-text">
+            <span>Packaging Systems</span>
+            <span>STG PACS</span>
+          </div>
+        </a>
+      </div>
+      <nav class="footer-nav-block" aria-label="Footer Navigation">
+        <a href="about.html" class="footer-nav-link">About STG Pacs</a>
+        <a href="products.html" class="footer-nav-link">Solutions</a>
+        <a href="inquiry.html" class="footer-nav-link">Machine Inquiry</a>
+        <a href="contact.html" class="footer-nav-link">Contact Us</a>
+      </nav>
+    </div>
+  </div>
+  <hr class="footer-divider">
+  <div class="footer-bottom-inner">
+    <div>
+      <div class="footer-col-label">TEL</div>
+      <div class="footer-col-val">+91 9819039001<br>+91 8591105143</div>
+    </div>
+    <div>
+      <div class="footer-col-label">EMAIL</div>
+      <div class="footer-col-val">packgenics17@gmail.com</div>
+    </div>
+    <div>
+      <div class="footer-col-label">ADDRESS</div>
+      <div class="footer-col-val">A-6, Wadegati Society, Datar Colony,<br>Bhandup East, Mumbai – 400042</div>
+    </div>
+    <div class="footer-cta-col">
+      <a href="contact.html" class="footer-cta-btn" id="footer-cta-contact">
+        CONTACT US <span>+</span>
+      </a>
+      <a href="inquiry.html" class="footer-cta-btn" id="footer-cta-catalogue">
+        MACHINE INQUIRY <span>+</span>
+      </a>
+    </div>
+  </div>
+  <div class="footer-copyright">
+    &copy; 2026 STG Pacs (Packgenics Packaging &amp; Automation) · All rights reserved.
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════════
+     MOBILE MENU DRAWER
+═══════════════════════════════════════════ -->
+<div class="menu-overlay" id="menu-overlay"></div>
+<div class="menu-drawer" id="menu-drawer" role="dialog" aria-label="Mobile Navigation Menu">
+  <button class="menu-drawer-close" id="menu-drawer-close" aria-label="Close menu">✕</button>
+  <nav class="menu-drawer-links" aria-label="Mobile Navigation">
+    <a href="products.html" class="menu-drawer-link">Products</a>
+    <a href="inquiry.html" class="menu-drawer-link">Machine Inquiry</a>
+    <a href="about.html" class="menu-drawer-link">About STG Pacs</a>
+    <a href="contact.html" class="menu-drawer-link">Contact Us</a>
+  </nav>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     INQUIRY SIDEBAR DRAWER
+═══════════════════════════════════════════ -->
+<div class="menu-overlay" id="inquiry-overlay"></div>
+<aside class="inquiry-drawer" id="inquiry-drawer" role="dialog" aria-label="Inquiry List">
+  <div class="inquiry-drawer-header">
+    <span class="inquiry-drawer-title">Quote Inquiry List</span>
+    <button class="inquiry-drawer-close" id="inquiry-drawer-close" aria-label="Close inquiry">✕</button>
+  </div>
+  <div class="inquiry-drawer-items" id="inquiry-drawer-items"></div>
+  <div class="inquiry-drawer-footer">
+    <p style="font-size:0.82rem;color:var(--text-light);text-align:center;">Add all required machines before submitting.</p>
+    <a href="inquiry.html" class="inquiry-go-btn" id="inquiry-proceed-btn">Proceed to Inquiry Form →</a>
+  </div>
+</aside>
+
+<!-- ═══════════════════════════════════════════
+     SEARCH MODAL
+═══════════════════════════════════════════ -->
+<div class="search-modal-wrap" id="search-modal-wrap" role="dialog" aria-label="Search">
+  <div class="search-modal-box" id="search-modal-box">
+    <div class="search-modal-input-wrap">
+      <span class="search-icon">🔍</span>
+      <input class="search-input" id="search-input" type="text" placeholder="Search machinery, models, applications…" autocomplete="off">
+    </div>
+    <div class="search-results-list" id="search-results-list">
+      <div class="search-empty">Type to search STG Pacs machinery…</div>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

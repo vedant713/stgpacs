@@ -1,0 +1,424 @@
+[
+  {
+    "id": "pg-oil",
+    "name": "PG-Oil Filling Machine",
+    "category": "filling",
+    "appTab": "filling",
+    "shortName": "Oil Filling Machine",
+    "sub": "PLC based \u00b7 2-8 heads",
+    "image": "images/products/FILLCAPLABEL_MACHINE_cataloge_p2_img1.png",
+    "gallery": [
+      "images/products/FILLCAPLABEL_MACHINE_cataloge_p2_img1.png",
+      "images/products/FILLCAPLABEL_MACHINE_cataloge_p2_img2.png",
+      "images/products/FILLCAPLABEL_MACHINE_cataloge_p2_img3.png"
+    ],
+    "desc": "",
+    "features": [],
+    "specs": {},
+    "source_pdf": "brochure1/FILL,CAP,LABEL MACHINE cataloge.pdf",
+    "pages": [
+      2
+    ]
+  },
+  {
+    "id": "pg-15ltr",
+    "name": "PG-15Ltr Oil Filling Machine",
+    "category": "filling",
+    "appTab": "filling",
+    "shortName": "15Ltr Oil Filling Machine",
+    "sub": "Gear pump \u00b7 1-15 ltr capacity",
+    "image": "images/products/FILLCAPLABEL_MACHINE_cataloge_p2_img1.png",
+    "gallery": [
+      "images/products/FILLCAPLABEL_MACHINE_cataloge_p2_img1.png",
+      "images/products/FILLCAPLABEL_MACHINE_cataloge_p2_img2.png",
+      "images/products/FILLCAPLABEL_MACHINE_cataloge_p2_img3.png"
+    ],
+    "desc": "",
+    "features": [],
+    "specs": {},
+    "source_pdf": "brochure1/FILL,CAP,LABEL MACHINE cataloge.pdf",
+    "pages": [
+      2
+    ]
+  },
+  {
+    "id": "pg-capping",
+    "name": "PG-Capping Machine",
+    "category": "filling",
+    "appTab": "filling",
+    "shortName": "ROPP/PLC Capping Machine",
+    "sub": "Stainless steel \u00b7 Height adjustable",
+    "image": "images/products/FILLCAPLABEL_MACHINE_cataloge_p3_img1.png",
+    "gallery": [
+      "images/products/FILLCAPLABEL_MACHINE_cataloge_p3_img1.png",
+      "images/products/FILLCAPLABEL_MACHINE_cataloge_p3_img2.png",
+      "images/products/FILLCAPLABEL_MACHINE_cataloge_p3_img3.png"
+    ],
+    "desc": "",
+    "features": [],
+    "specs": {},
+    "source_pdf": "brochure1/FILL,CAP,LABEL MACHINE cataloge.pdf",
+    "pages": [
+      3
+    ]
+  },
+  {
+    "id": "pg-labelling",
+    "name": "PG-Labelling Machine",
+    "category": "filling",
+    "appTab": "filling",
+    "shortName": "Sticker Labelling Machine",
+    "sub": "Full/partial wrap \u00b7 Self-adhesive",
+    "image": "images/products/FILLCAPLABEL_MACHINE_cataloge_p3_img1.png",
+    "gallery": [
+      "images/products/FILLCAPLABEL_MACHINE_cataloge_p3_img1.png",
+      "images/products/FILLCAPLABEL_MACHINE_cataloge_p3_img2.png",
+      "images/products/FILLCAPLABEL_MACHINE_cataloge_p3_img3.png"
+    ],
+    "desc": "",
+    "features": [],
+    "specs": {},
+    "source_pdf": "brochure1/FILL,CAP,LABEL MACHINE cataloge.pdf",
+    "pages": [
+      3
+    ]
+  },
+  {
+    "id": "pg-cream",
+    "name": "PG-Cream Filling Machine",
+    "category": "filling",
+    "appTab": "filling",
+    "shortName": "Cream Filling Machine",
+    "sub": "Pneumatic pin valve \u00b7 1-4 heads",
+    "image": "images/products/FILLCAPLABEL_MACHINE_cataloge_p4_img1.png",
+    "gallery": [
+      "images/products/FILLCAPLABEL_MACHINE_cataloge_p4_img1.png",
+      "images/products/FILLCAPLABEL_MACHINE_cataloge_p4_img2.png"
+    ],
+    "desc": "",
+    "features": [],
+    "specs": {},
+    "source_pdf": "brochure1/FILL,CAP,LABEL MACHINE cataloge.pdf",
+    "pages": [
+      4
+    ]
+  },
+  {
+    "id": "pg-combo",
+    "name": "Taping & Strapping Combo Machine",
+    "category": "inline",
+    "appTab": "forming",
+    "shortName": "Taping & Strapping Combo",
+    "sub": "Carton sealing + strapping line",
+    "image": "images/products/PG_TAPING_AND_STRAPPING_COMBO_MACHINE_p2_img1.png",
+    "gallery": [
+      "images/products/PG_TAPING_AND_STRAPPING_COMBO_MACHINE_p2_img1.png",
+      "images/products/PG_TAPING_AND_STRAPPING_COMBO_MACHINE_p2_img2.png"
+    ],
+    "desc": "",
+    "features": [
+      "Equipped with extensive and right & left",
+      "Connected with strapping machine,",
+      "Customize different carton size."
+    ],
+    "specs": {},
+    "source_pdf": "brochure1/PG TAPING AND STRAPPING COMBO MACHINE.pdf",
+    "pages": [
+      2
+    ]
+  },
+  {
+    "id": "pg-as03",
+    "name": "PG-AS03 Automatic Strapping Machine",
+    "category": "strapping",
+    "appTab": "strapping",
+    "shortName": "Auto Strapping Machine",
+    "sub": "Aluminum arch \u00b7 24V safety",
+    "image": "images/products/PG-_AS_p2_img1.png",
+    "gallery": [
+      "images/products/PG-_AS_p2_img1.png",
+      "images/products/PG-_AS_p2_img2.png",
+      "images/products/PG-_AS_p2_img3.png"
+    ],
+    "desc": "",
+    "features": [],
+    "specs": {},
+    "source_pdf": "brochure1/PG- AS.pdf",
+    "pages": [
+      2
+    ]
+  },
+  {
+    "id": "pg-fas04",
+    "name": "PG-FAS04 Fully Automatic Strapping System",
+    "category": "strapping",
+    "appTab": "strapping",
+    "shortName": "Fully Auto Strapping System",
+    "sub": "With conveyors \u00b7 Photocell",
+    "image": "images/products/PG-_AS_p3_img1.png",
+    "gallery": [
+      "images/products/PG-_AS_p3_img1.png",
+      "images/products/PG-_AS_p3_img2.png",
+      "images/products/PG-_AS_p3_img3.png"
+    ],
+    "desc": "",
+    "features": [],
+    "specs": {},
+    "source_pdf": "brochure1/PG- AS.pdf",
+    "pages": [
+      3
+    ]
+  },
+  {
+    "id": "pg-ct01",
+    "name": "PG-CT01 Standard Carton Sealer",
+    "category": "sealers",
+    "appTab": "sealing",
+    "shortName": "Standard Carton Sealer",
+    "sub": "Top & bottom belt drive",
+    "image": "images/products/PG-_CT_N_p2_img1.png",
+    "gallery": [
+      "images/products/PG-_CT_N_p2_img1.png",
+      "images/products/PG-_CT_N_p2_img2.jpeg",
+      "images/products/PG-_CT_N_p2_img3.png",
+      "images/products/PG-_CT_N_p2_img4.png"
+    ],
+    "desc": "",
+    "features": [
+      "Equipped with Top & Bottom Belts can transport light cartons and keeps sealing on the",
+      "Suitable for various carton sizes for adhesive tape sealing, with compact design can be used",
+      "Optional extensive working table can integrate various packaging equipment working on a"
+    ],
+    "specs": {},
+    "source_pdf": "brochure1/PG- CT N.pdf",
+    "pages": [
+      2
+    ]
+  },
+  {
+    "id": "pg-ct02",
+    "name": "PG-CT02 Top & Side Double-Belt Auto Flap Folding Carton Sealer",
+    "category": "sealers",
+    "appTab": "sealing",
+    "shortName": "Auto Flap Folding Sealer",
+    "sub": "Auto front, rear & side flaps",
+    "image": "images/products/PG-_CT_N_p3_img1.png",
+    "gallery": [
+      "images/products/PG-_CT_N_p3_img1.png",
+      "images/products/PG-_CT_N_p3_img2.png",
+      "images/products/PG-_CT_N_p3_img3.jpeg",
+      "images/products/PG-_CT_N_p3_img4.png"
+    ],
+    "desc": "",
+    "features": [
+      "Equipped with the top, side double-belts driven can transport both heavy and light cartons and keeps",
+      "Suitable for various carton sizes for adhesive tape sealing, with compact design can be used in many",
+      "Simplified operating device can easily fit different shapes of cartons and seal two tapes on top and",
+      "Durable and stable driven belts can provide operators with working ease when proceeding with",
+      "The height and the width of the carton can be adjusted by the crank handle and it is easy to adjust.",
+      "When the users feed the carton into the machine, the machine will automatically fold the front flap, rear",
+      "Optional extensive working tables can integrate various packaging equipment working on a packing line."
+    ],
+    "specs": {},
+    "source_pdf": "brochure1/PG- CT N.pdf",
+    "pages": [
+      3
+    ]
+  },
+  {
+    "id": "pg-ct03",
+    "name": "PG-CT03 Top & Side Belt Random Carton Sealer with Sensor",
+    "category": "sealers",
+    "appTab": "sealing",
+    "shortName": "Random Carton Sealer",
+    "sub": "Peak blade \u00b7 Sensor interlock",
+    "image": "images/products/PG-_CT_N_p4_img1.png",
+    "gallery": [
+      "images/products/PG-_CT_N_p4_img1.png",
+      "images/products/PG-_CT_N_p4_img2.png",
+      "images/products/PG-_CT_N_p4_img3.jpeg",
+      "images/products/PG-_CT_N_p4_img4.png"
+    ],
+    "desc": "",
+    "features": [
+      "Equipped with top and side double-belts can transport both heavy and light cartons and keeps sealing on the center of",
+      "Suitable for various carton sizes for adhesive tape sealing, with compact design can be used in many different working",
+      "Simplified operating device can easily fit different shapes of cartons and seal two tapes on top and bottom at one time.",
+      "Durable and stable driven belts can provide operators with working ease when proceeding with continued sealing",
+      "Could be worked with other auto packaging equipment among the process such as auto strapping machinery with",
+      "By using advanced peak type cutting blade can easily cut off adhesive tape, not to jagged or tear to shred.",
+      "Optional extensive working tables can integrate various packaging equipment working on a packing line."
+    ],
+    "specs": {},
+    "source_pdf": "brochure1/PG- CT N.pdf",
+    "pages": [
+      4
+    ]
+  },
+  {
+    "id": "pg-ct04",
+    "name": "PG-CT04 Side Sealing Carton Sealer",
+    "category": "sealers",
+    "appTab": "sealing",
+    "shortName": "Side Sealing Carton Sealer",
+    "sub": "Right & left side taping",
+    "image": "images/products/PG-_CT_N_p5_img1.png",
+    "gallery": [
+      "images/products/PG-_CT_N_p5_img1.png",
+      "images/products/PG-_CT_N_p5_img2.jpeg",
+      "images/products/PG-_CT_N_p5_img3.png",
+      "images/products/PG-_CT_N_p5_img4.png"
+    ],
+    "desc": "",
+    "features": [
+      "Equipped with top and bottom belts can transport both heavy and light cartons and keeps sealing on the",
+      "Suitable for various carton sizes for adhesive tape sealing, with compact design can be used in many",
+      "Simplified operating device can easily fit different shapes of cartons and seal two tapes on the right and left",
+      "Durable and stable driven belts can provide operators with working ease when proceeding with continued",
+      "Could be worked with other auto packaging equipment among the process such as auto strapping",
+      "By using advanced peak type cutting blade can easily cut off adhesive tape, not to jagged or tear to shred.",
+      "Optional extensive working tables can integrate various packaging equipment working on a packing line."
+    ],
+    "specs": {},
+    "source_pdf": "brochure1/PG- CT N.pdf",
+    "pages": [
+      5
+    ]
+  },
+  {
+    "id": "pg-ct05",
+    "name": "PG-CT05 Fully Automatic Pneumatic 4-Taping-Head Carton Sealer",
+    "category": "sealers",
+    "appTab": "sealing",
+    "shortName": "Pneumatic 4-Taping-Head Sealer",
+    "sub": "Fully automatic \u00b7 4 taping heads",
+    "image": "images/products/PG-_CT_N_p6_img1.png",
+    "gallery": [
+      "images/products/PG-_CT_N_p6_img1.png",
+      "images/products/PG-_CT_N_p6_img2.jpeg",
+      "images/products/PG-_CT_N_p6_img3.png",
+      "images/products/PG-_CT_N_p6_img4.png"
+    ],
+    "desc": "",
+    "features": [
+      "Equipped with top & bottom belts driving device with 4 sets of taping head on both sides.",
+      "The width & height of cartons are adjusted by an automatic pneumatic system and it is suitable for the fully-",
+      "Durable and stable driven belts can provide operators with working ease when proceeding with continued",
+      "Opening offer for customized machinery.",
+      "Equipped with power roller table and pneumatic pushing bar."
+    ],
+    "specs": {},
+    "source_pdf": "brochure1/PG- CT N.pdf",
+    "pages": [
+      6
+    ]
+  },
+  {
+    "id": "pg-sa01",
+    "name": "PG-SA01 Semi-Auto Strapping Machine",
+    "category": "strapping",
+    "appTab": "strapping",
+    "shortName": "Semi-Auto Strapping Machine",
+    "sub": "20-sec instant heating",
+    "image": "images/products/PG-_SA_p2_img1.png",
+    "gallery": [
+      "images/products/PG-_SA_p2_img1.png",
+      "images/products/PG-_SA_p2_img2.png",
+      "images/products/PG-_SA_p2_img3.png"
+    ],
+    "desc": "",
+    "features": [],
+    "specs": {},
+    "source_pdf": "brochure1/PG- SA.pdf",
+    "pages": [
+      2
+    ]
+  },
+  {
+    "id": "pg-sa02",
+    "name": "PG-SA02 Semi-Auto Strapping Machine",
+    "category": "strapping",
+    "appTab": "strapping",
+    "shortName": "Semi-Auto Strapping Machine",
+    "sub": "Easy operation \u00b7 Tabletop",
+    "image": "images/products/PG-_SA_p3_img1.png",
+    "gallery": [
+      "images/products/PG-_SA_p3_img1.png",
+      "images/products/PG-_SA_p3_img2.png",
+      "images/products/PG-_SA_p3_img3.png"
+    ],
+    "desc": "",
+    "features": [],
+    "specs": {},
+    "source_pdf": "brochure1/PG- SA.pdf",
+    "pages": [
+      3
+    ]
+  },
+  {
+    "id": "pg-lift",
+    "name": "Hydraulic Scissor Lift",
+    "category": "inline",
+    "appTab": "wrapping",
+    "shortName": "Hydraulic Scissor Lift",
+    "sub": "500kg \u2013 15,000kg \u00b7 Custom heights",
+    "image": "images/products/PG-_SCIOSSOR_LIFT_p2_img1.png",
+    "gallery": [
+      "images/products/PG-_SCIOSSOR_LIFT_p2_img1.png",
+      "images/products/PG-_SCIOSSOR_LIFT_p2_img2.png",
+      "images/products/PG-_SCIOSSOR_LIFT_p2_img3.png"
+    ],
+    "desc": "",
+    "features": [],
+    "specs": {},
+    "source_pdf": "brochure1/PG- SCIOSSOR LIFT.pdf",
+    "pages": [
+      2
+    ]
+  },
+  {
+    "id": "pg-online",
+    "name": "PG-Online Strapping Machine",
+    "category": "strapping",
+    "appTab": "strapping",
+    "shortName": "Online Strapping Machine",
+    "sub": "With photocell \u00b7 Conveyor compatible",
+    "image": "images/products/Online_strapping_machine___p2_img1.png",
+    "gallery": [
+      "images/products/Online_strapping_machine___p2_img1.png"
+    ],
+    "desc": "",
+    "features": [],
+    "specs": {},
+    "source_pdf": "brochure2/Online strapping machine .pdf",
+    "pages": [
+      2
+    ]
+  },
+  {
+    "id": "pg-grinder",
+    "name": "PG-Grinder RE16",
+    "category": "grinder",
+    "appTab": "wrapping",
+    "shortName": "Plastic Grinder RE16",
+    "sub": "80-100 kg/hr \u00b7 15mm mesh",
+    "image": "images/products/_RE_16_WITH_BLOWER_p2_img1.png",
+    "gallery": [
+      "images/products/_RE_16_WITH_BLOWER_p2_img1.png",
+      "images/products/_RE_16_WITH_BLOWER_p3_img1.png",
+      "images/products/_RE_16_WITH_BLOWER_p3_img2.png",
+      "images/products/_RE_16_WITH_BLOWER_p3_img3.png",
+      "images/products/_RE_16_WITH_BLOWER_p3_img4.png",
+      "images/products/_RE_16_WITH_BLOWER_p3_img5.png",
+      "images/products/_RE_16_WITH_BLOWER_p3_img6.png"
+    ],
+    "desc": "",
+    "features": [],
+    "specs": {},
+    "source_pdf": "brochure2/_RE 16 WITH BLOWER.pdf",
+    "pages": [
+      2,
+      3
+    ]
+  }
+]
