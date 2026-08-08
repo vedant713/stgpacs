@@ -6,6 +6,7 @@
   <title>Products | STG Pacs Packaging Machinery</title>
   <meta name="description" content="Browse STG Pacs full catalog of carton erectors, carton sealers, strapping machines and inline systems. Filter by application and request a quote.">
   <link rel="stylesheet" href="css/style.css">
+  <script>(function(){var t=localStorage.getItem('stgpacs_theme');if(t==='dark')document.documentElement.classList.add('dark');})();</script>
 </head>
 <body>
 
@@ -30,6 +31,7 @@
     </nav>
     <div class="header-actions">
       <button class="icon-btn" id="search-btn" aria-label="Search">🔍</button>
+      <button class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
       <button class="icon-btn" aria-label="Language">🌐</button>
       <button class="icon-btn mobile-toggle" id="mobile-toggle" aria-label="Menu">☰</button>
     </div>
@@ -54,7 +56,6 @@
 <!-- CATALOG LAYOUT -->
 <div class="catalog-wrap" id="catalog-main-wrap">
 
-  <!-- Sidebar -->
   <aside class="catalog-sidebar" id="catalog-sidebar">
     <h2 style="font-family:var(--font-cond);font-weight:800;font-size:1rem;text-transform:uppercase;letter-spacing:0.12em;color:var(--navy);margin-bottom:16px;">SOLUTIONS</h2>
 
@@ -63,9 +64,6 @@
         BY PRODUCT <span class="sg-icon">+</span>
       </div>
       <div class="sidebar-sub" id="sg-sub-product">
-        <label class="sidebar-sub-item" for="filter-erectors">
-          <input type="checkbox" class="sidebar-filter-check cat-filter" id="filter-erectors" value="erectors"> Carton Erectors
-        </label>
         <label class="sidebar-sub-item" for="filter-sealers">
           <input type="checkbox" class="sidebar-filter-check cat-filter" id="filter-sealers" value="sealers"> Carton Sealers
         </label>
@@ -73,7 +71,13 @@
           <input type="checkbox" class="sidebar-filter-check cat-filter" id="filter-strapping" value="strapping"> Strapping Machines
         </label>
         <label class="sidebar-sub-item" for="filter-inline">
-          <input type="checkbox" class="sidebar-filter-check cat-filter" id="filter-inline" value="inline"> Inline Systems
+          <input type="checkbox" class="sidebar-filter-check cat-filter" id="filter-inline" value="inline"> Inline Systems & Lifts
+        </label>
+        <label class="sidebar-sub-item" for="filter-filling">
+          <input type="checkbox" class="sidebar-filter-check cat-filter" id="filter-filling" value="filling"> Filling / Capping / Labelling
+        </label>
+        <label class="sidebar-sub-item" for="filter-grinder">
+          <input type="checkbox" class="sidebar-filter-check cat-filter" id="filter-grinder" value="grinder"> Plastic Grinder
         </label>
       </div>
     </div>
@@ -81,14 +85,17 @@
     <div class="sidebar-group" id="sidebar-by-application">
       <div class="sidebar-group-header" id="sg-header-app">BY APPLICATION <span class="sg-icon">+</span></div>
       <div class="sidebar-sub" id="sg-sub-app">
-        <label class="sidebar-sub-item" for="filter-forming">
-          <input type="checkbox" class="sidebar-filter-check cat-filter" id="filter-forming" value="erectors"> Forming
-        </label>
         <label class="sidebar-sub-item" for="filter-sealing-app">
           <input type="checkbox" class="sidebar-filter-check cat-filter" id="filter-sealing-app" value="sealers"> Sealing
         </label>
         <label class="sidebar-sub-item" for="filter-strapping-app">
           <input type="checkbox" class="sidebar-filter-check cat-filter" id="filter-strapping-app" value="strapping"> Strapping
+        </label>
+        <label class="sidebar-sub-item" for="filter-filling-app">
+          <input type="checkbox" class="sidebar-filter-check cat-filter" id="filter-filling-app" value="filling"> Filling & Packaging
+        </label>
+        <label class="sidebar-sub-item" for="filter-grinder-app">
+          <input type="checkbox" class="sidebar-filter-check cat-filter" id="filter-grinder-app" value="grinder"> Grinding & Recycling
         </label>
       </div>
     </div>
@@ -96,11 +103,12 @@
     <div class="sidebar-group" id="sidebar-by-industry">
       <div class="sidebar-group-header" id="sg-header-ind">BY INDUSTRY <span class="sg-icon">+</span></div>
       <div class="sidebar-sub" id="sg-sub-ind">
-        <div class="sidebar-sub-item">Food &amp; Beverage</div>
+        <div class="sidebar-sub-item">Food & Beverage</div>
         <div class="sidebar-sub-item">Textile</div>
-        <div class="sidebar-sub-item">Chemical</div>
-        <div class="sidebar-sub-item">Logistic</div>
-        <div class="sidebar-sub-item">Furniture</div>
+        <div class="sidebar-sub-item">Chemical & Petrochemical</div>
+        <div class="sidebar-sub-item">Logistic & Warehousing</div>
+        <div class="sidebar-sub-item">Pharmaceutical</div>
+        <div class="sidebar-sub-item">Plastics & Recycling</div>
       </div>
     </div>
   </aside>
