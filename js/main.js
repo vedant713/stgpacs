@@ -472,8 +472,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const menuDrawer = document.getElementById('menu-drawer');
   const menuClose = document.getElementById('menu-drawer-close');
 
-  const openMenu = () => { menuOverlay?.classList.add('open'); menuDrawer?.classList.add('open'); };
-  const closeMenu = () => { menuOverlay?.classList.remove('open'); menuDrawer?.classList.remove('open'); };
+  const openMenu = () => { menuOverlay?.classList.add('open'); menuDrawer?.classList.add('open'); document.body.style.overflow = 'hidden'; };
+  const closeMenu = () => { menuOverlay?.classList.remove('open'); menuDrawer?.classList.remove('open'); document.body.style.overflow = ''; };
 
   menuToggle?.addEventListener('click', openMenu);
   menuClose?.addEventListener('click', closeMenu);
@@ -488,11 +488,13 @@ document.addEventListener('DOMContentLoaded', () => {
   const openInquiryDrawer = () => {
     inquiryDrawer?.classList.add('open');
     inquiryOverlay?.classList.add('open');
+    document.body.style.overflow = 'hidden';
     cart._updateUI();
   };
   const closeInquiryDrawer = () => {
     inquiryDrawer?.classList.remove('open');
     inquiryOverlay?.classList.remove('open');
+    document.body.style.overflow = '';
   };
 
   document.getElementById('rp-inquiry-btn')?.addEventListener('click', openInquiryDrawer);
@@ -504,8 +506,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const searchInput = document.getElementById('search-input');
   const searchResultsList = document.getElementById('search-results-list');
 
-  const openSearch = () => { searchWrap?.classList.add('open'); setTimeout(() => searchInput?.focus(), 80); renderSearch(''); };
-  const closeSearch = () => searchWrap?.classList.remove('open');
+  const openSearch = () => { searchWrap?.classList.add('open'); document.body.style.overflow = 'hidden'; setTimeout(() => searchInput?.focus(), 80); renderSearch(''); };
+  const closeSearch = () => { searchWrap?.classList.remove('open'); document.body.style.overflow = ''; };
 
   document.getElementById('search-btn')?.addEventListener('click', openSearch);
   searchWrap?.addEventListener('click', e => { if (e.target === searchWrap) closeSearch(); });
