@@ -27,6 +27,7 @@ const PRODUCTS = [
   /* ── Strapping Machines ── */
   {
     id: 'pg-sa01',
+    industries: ['logistics','general'],
     name: 'PG-SA01 Semi-Automatic Strapping Machine',
     category: 'strapping',
     appTab: 'strapping',
@@ -44,6 +45,7 @@ const PRODUCTS = [
   },
   {
     id: 'pg-sa02',
+    industries: ['logistics','general'],
     name: 'PG-SA02 Semi-Automatic Strapping Machine',
     category: 'strapping',
     appTab: 'strapping',
@@ -62,6 +64,7 @@ const PRODUCTS = [
   },
   {
     id: 'pg-as03',
+    industries: ['logistics','general'],
     name: 'PG-AS03 Automatic Strapping Machine',
     category: 'strapping',
     appTab: 'strapping',
@@ -79,6 +82,7 @@ const PRODUCTS = [
   },
   {
     id: 'pg-fas04',
+    industries: ['logistics','general'],
     name: 'PG-FAS04 Fully Automatic Strapping System',
     category: 'strapping',
     appTab: 'strapping',
@@ -98,6 +102,7 @@ const PRODUCTS = [
   /* ── Online Strapping Machine ── */
   {
     id: 'pg-online-strapping',
+    industries: ['logistics','general'],
     name: 'Online Strapping Machine',
     category: 'strapping',
     appTab: 'strapping',
@@ -116,6 +121,7 @@ const PRODUCTS = [
   /* ── Carton Sealers (CT) ── */
   {
     id: 'pg-ct-basic',
+    industries: ['food','pharma','logistics','general'],
     name: 'PG-CT Standard Carton Sealer',
     category: 'sealers',
     appTab: 'sealing',
@@ -132,6 +138,7 @@ const PRODUCTS = [
   },
   {
     id: 'pg-ct-side-belt',
+    industries: ['food','pharma','logistics','general'],
     name: 'PG-CT Side-Belt Carton Sealer',
     category: 'sealers',
     appTab: 'sealing',
@@ -149,6 +156,7 @@ const PRODUCTS = [
   },
   {
     id: 'pg-ct-random',
+    industries: ['food','pharma','logistics','general'],
     name: 'PG-CT Random Carton Sealer with Conveyor',
     category: 'sealers',
     appTab: 'sealing',
@@ -165,6 +173,7 @@ const PRODUCTS = [
   },
   {
     id: 'pg-ct-side-sealer',
+    industries: ['food','pharma','logistics','general'],
     name: 'PG-CT Side Sealing Machine',
     category: 'sealers',
     appTab: 'sealing',
@@ -181,6 +190,7 @@ const PRODUCTS = [
   },
   {
     id: 'pg-ct-pneumatic',
+    industries: ['food','pharma','logistics','general'],
     name: 'PG-CT Fully Automatic Pneumatic Carton Sealer',
     category: 'sealers',
     appTab: 'sealing',
@@ -200,6 +210,7 @@ const PRODUCTS = [
   /* ── Taping & Strapping Combo ── */
   {
     id: 'pg-combo-tape-strap',
+    industries: ['logistics','general'],
     name: 'Taping & Strapping Combo Machine',
     category: 'inline',
     appTab: 'forming',
@@ -218,6 +229,7 @@ const PRODUCTS = [
   /* ── Scissor Lift ── */
   {
     id: 'pg-scissor-lift',
+    industries: ['logistics','general','plastics'],
     name: 'Hydraulic Scissor Lift',
     category: 'inline',
     appTab: 'forming',
@@ -237,6 +249,7 @@ const PRODUCTS = [
   /* ── Filling, Capping, Labelling ── */
   {
     id: 'pg-oil-filling',
+    industries: ['food','chemical','pharma'],
     name: 'Automatic Oil/Liquid Filling Machine',
     category: 'filling',
     appTab: 'filling',
@@ -253,6 +266,7 @@ const PRODUCTS = [
   },
   {
     id: 'pg-15ltr-filling',
+    industries: ['food','chemical'],
     name: '15 Ltr Oil Filling Machine',
     category: 'filling',
     appTab: 'filling',
@@ -268,6 +282,7 @@ const PRODUCTS = [
   },
   {
     id: 'pg-capping',
+    industries: ['food','pharma','chemical'],
     name: 'Automatic ROPP/PLC Capping Machine',
     category: 'filling',
     appTab: 'filling',
@@ -284,6 +299,7 @@ const PRODUCTS = [
   },
   {
     id: 'pg-labelling',
+    industries: ['food','pharma','chemical'],
     name: 'Automatic Sticker Labelling Machine',
     category: 'filling',
     appTab: 'filling',
@@ -299,6 +315,7 @@ const PRODUCTS = [
   },
   {
     id: 'pg-cream-filling',
+    industries: ['pharma','food','chemical'],
     name: 'Cream/Jam/Lotion Filling Machine',
     category: 'filling',
     appTab: 'filling',
@@ -317,6 +334,7 @@ const PRODUCTS = [
   /* ── Plastic Grinder ── */
   {
     id: 'pg-grinder-re16',
+    industries: ['plastics'],
     name: 'Plastic Grinder Machine RE 16" with Blower',
     category: 'grinder',
     appTab: 'grinder',
@@ -562,15 +580,18 @@ document.addEventListener('DOMContentLoaded', () => {
   if (catalogGrid) {
     const catalogSearch = document.getElementById('catalog-search-input');
     const filterChecks = document.querySelectorAll('.cat-filter');
+    const indChecks = document.querySelectorAll('.ind-filter');
     const urlQ = new URLSearchParams(location.search).get('q') || '';
 
     const renderCatalog = () => {
       const query = (catalogSearch?.value || '').toLowerCase();
       const active = [...filterChecks].filter(c => c.checked).map(c => c.value);
+      const activeInd = [...indChecks].filter(c => c.checked).map(c => c.value);
       const filtered = PRODUCTS.filter(p => {
         const matchQ = !query || p.name.toLowerCase().includes(query) || p.desc.toLowerCase().includes(query);
         const matchCat = !active.length || active.includes(p.category);
-        return matchQ && matchCat;
+        const matchInd = !activeInd.length || (p.industries && p.industries.some(i => activeInd.includes(i)));
+        return matchQ && matchCat && matchInd;
       });
       if (!filtered.length) {
         catalogGrid.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:60px;color:var(--text-light);">No products match the selected filters.</div>';
@@ -608,6 +629,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     catalogSearch?.addEventListener('input', renderCatalog);
     filterChecks.forEach(c => c.addEventListener('change', renderCatalog));
+    indChecks.forEach(c => c.addEventListener('change', renderCatalog));
 
     // pre-fill search from URL
     if (urlQ && catalogSearch) {
