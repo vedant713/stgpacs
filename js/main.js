@@ -529,7 +529,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     searchResultsList.innerHTML = matches.map(p => `
       <div class="search-result-item" onclick="location.href='products.html?q=${encodeURIComponent(p.id)}'">
-        <img src="images/hero-bg.png" alt="${p.name}" class="search-result-img">
+        <img src="${p.image || 'images/hero-bg.png'}" alt="${p.name}" class="search-result-img" onerror="this.src='images/hero-bg.png'">
         <div>
           <div class="search-result-name">${p.name}</div>
           <div class="search-result-cat">${p.category.toUpperCase()}</div>
